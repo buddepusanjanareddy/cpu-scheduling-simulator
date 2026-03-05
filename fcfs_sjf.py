@@ -1,5 +1,4 @@
-# CPU Scheduling Simulator - FCFS & SJF
-# Sana Version for SURE 2026 Application
+
 
 def fcfs(processes):
     processes.sort(key=lambda x: x[1])  # sort by arrival time
